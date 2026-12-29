@@ -18,6 +18,7 @@ I build zero-dependency developer CLIs, multi-agent verification harnesses, and 
 
 ### Merged Upstream Fixes
 
+- [T3 Code #68410](https://github.com/pingdotgg/t3code/pull/68410): Give Jira task lists and their first task item distinct ADF `localId` values.
 - [OpenClaw #233415](https://github.com/openclaw/openclaw/pull/233415): Prevent Google streaming adapter from emitting or appending text after abort.
 - [Redcell #704](https://github.com/martian56/redcell/pull/704): Honor saved provider `api_base` for keyless providers in a single resolver.
 - [flisk-cli #1402](https://github.com/flisk-sh/flisk-cli/pull/1402): Propagate `AbortSignal` across MCP `wait`, `status`, `config_verify`, and `stack_assign`.
@@ -25,6 +26,8 @@ I build zero-dependency developer CLIs, multi-agent verification harnesses, and 
 <details>
 <summary><strong>Active open PRs</strong></summary>
 
+- [pingdotgg/t3code#68373](https://github.com/pingdotgg/t3code/pull/68373): Render nested Jira checklists as indented task items (`Macroscope APPROVED`).
+- [pingdotgg/t3code#68411](https://github.com/pingdotgg/t3code/pull/68411): Keep deleted Bitbucket Data Center comments out when older activities carry them (`Macroscope APPROVED`).
 - [ansible/ansible-lint#5323](https://github.com/ansible/ansible-lint/pull/5323): Preserve non-option command arguments containing `=` in `no-free-form` transforms.
 - [version-fox/vfox#1213](https://github.com/version-fox/vfox/pull/1213): Guard unhooked session scope in `unuse` and report which shell scope holds a version.
 - [open-gsd/gsd-core#7658](https://github.com/open-gsd/gsd-core/pull/7658): Fall back to `date` when `audit-open` `updated` frontmatter is empty or bare.
